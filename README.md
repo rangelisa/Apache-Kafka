@@ -56,9 +56,4 @@ Projeto desenvolvido para simular um sistema de vendas em e-commerce utilizando 
 
 
 
-\## Autor
-
-Aluno(a): (SEU NOME)
-
-
 
